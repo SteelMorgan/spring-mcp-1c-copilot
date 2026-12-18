@@ -43,14 +43,14 @@ jobs:
       run: ./gradlew build -x test
       
     - name: Upload test results
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       if: always()
       with:
         name: test-results
         path: build/test-results/test/
         
     - name: Upload build artifacts
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       with:
         name: build-artifacts
         path: build/libs/
